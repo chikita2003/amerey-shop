@@ -2,18 +2,25 @@
   "femme": [
     {
       "sub": "tenue",
-      "name": "Élégance Signature",
-      "price": "65 000 FCFA",
-      "photo": "assets/images/products/elegance_signature_mwydw9v6.jpg",
-      "desc": "Robe chic et sophistiquée, sublimée par un col contrasté, de jolis boutons et une ceinture élégante qui souligne la silhouette. Une pièce raffinée pour une allure féminine et distinguée. ✨"
+      "name": "Robe brodée blanche à manches bouffantes",
+      "price": "40 000 FCFA",
+      "photo": "assets/images/products/robe_brodee_blanche_a_manches_bouffantes_my2u3jnc.jpg",
+      "badge": "Premium"
     },
     {
       "sub": "tenue",
       "name": "Tailleur",
       "price": "75 000 FCFA",
-      "photo": "assets/images/products/tailleur_mwydt5zr.jpg",
+      "photo": "assets/images/products/tailleur_my2u2wly.jpg",
       "badge": "Premium",
       "desc": "Élégance, raffinement et modernité\nUn ensemble tailleur blanc chic aux lignes épurées, sublimé par une coupe fluide et sophistiquée. La tenue parfaite pour une allure féminine, élégante et affirmée. 🤍"
+    },
+    {
+      "sub": "tenue",
+      "name": "Élégance Signature",
+      "price": "65 000 FCFA",
+      "photo": "assets/images/products/elegance_signature_my2u2jk0.jpg",
+      "desc": "Robe chic et sophistiquée, sublimée par un col contrasté, de jolis boutons et une ceinture élégante qui souligne la silhouette. Une pièce raffinée pour une allure féminine et distinguée. ✨"
     },
     {
       "sub": "tenue",
@@ -25,13 +32,6 @@
         "Marron",
         "Beige"
       ]
-    },
-    {
-      "sub": "tenue",
-      "name": "Robe brodée blanche à manches bouffantes",
-      "price": "40 000 FCFA",
-      "photo": "assets/images/products/femme_broderie.jpg",
-      "badge": "Premium"
     },
     {
       "sub": "tenue",
