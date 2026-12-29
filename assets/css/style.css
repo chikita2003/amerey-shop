@@ -171,6 +171,30 @@
     background:linear-gradient(180deg, rgba(24,38,30,0.55) 0%, rgba(24,38,30,0.5) 32%, rgba(18,28,22,0.92) 100%);
   }
   .hero-content{position:relative; z-index:2; width:100%; padding:64px 24px 64px; max-width:1120px; margin:0 auto;}
+  /* Hero de fin d'année — « Bonne année 2027 » est dessiné dans la photo : on cadre
+     donc depuis le haut pour ne jamais le couper, et le contenu commence dessous.
+     Après les fêtes : retirer la classe hero-fete et remettre hero.jpg dans index.html. */
+  .hero-fete{background:#0a2a17;}
+  .hero-fete .hero-photo img{
+    width:100%; height:100%; object-position:center top;
+    transform-origin:50% 0; animation-name:kenburns-fete;
+  }
+  .hero-fete .hero-content{padding-top:max(64px, 14vw);}
+  @keyframes kenburns-fete{
+    from{transform:scale(1);}
+    to{transform:scale(1.05);}
+  }
+  /* Écrans en hauteur (téléphones, tablettes) : on montre la zone titre + boule + vêtements,
+     puis la photo se fond dans le vert. */
+  @media (max-aspect-ratio:1/1){
+    .hero-fete .hero-photo img{
+      width:163.5%; max-width:none; height:auto; margin-left:-40.2%;
+      transform-origin:55.2% 0;
+      -webkit-mask-image:linear-gradient(#000 60%, transparent);
+      mask-image:linear-gradient(#000 60%, transparent);
+    }
+    .hero-fete .hero-content{padding-top:26vw;}
+  }
   .eyebrow{
     text-transform:uppercase; letter-spacing:0.25em; font-size:13px; font-weight:700;
     color:var(--gold); margin-bottom:16px;
